@@ -4,4 +4,4 @@ Algún texto de relleno
 
 ## Subtitulo
 
-Ir aquí para [el contacto] (https://github.com/Franklin82-2015/legion-del-mal/wiki/Contact) 
+Ir aquí para [el contacto](https://github.com/Franklin82-2015/legion-del-mal/wiki/Contact) 
